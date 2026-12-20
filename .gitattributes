@@ -1,0 +1,2 @@
+# Keep the sample JSONL bytes (CRLF line endings) unchanged on every checkout.
+/public/data/hospitality_service.jsonl -text
